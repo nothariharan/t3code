@@ -32,7 +32,7 @@ import { useAtomCommand } from "~/state/use-atom-command";
 import { Button } from "../ui/button";
 import { Select, SelectItem, SelectPopup, SelectTrigger, SelectValue } from "../ui/select";
 import { LinkAccessPicker } from "../settings/LinkAccessPicker";
-import { useHandoffProject } from "./useHandoffProject";
+import { ConversationOnlyNote, useHandoffProject } from "./useHandoffProject";
 import { WorkLogRow } from "./WorkLog";
 
 const TITLE = msg("Move this thread");
@@ -135,6 +135,7 @@ function PendingHandoffRequest(props: {
   };
   const disabled = submitting || !canMove;
 
+  const conversationOnly = chosen?.conversationOnly === true;
   const move = (environmentId: EnvironmentId, projectId?: ProjectId) =>
     start({
       environmentId: props.environmentId,
@@ -143,6 +144,7 @@ function PendingHandoffRequest(props: {
         environmentId,
         turnItemId: item.id,
         ...(projectId === undefined ? {} : { projectId }),
+        ...(conversationOnly ? { conversationOnly } : {}),
       },
     });
 
@@ -250,6 +252,7 @@ function PendingHandoffRequest(props: {
         </div>
       ) : null}
       {project.picker}
+      {conversationOnly ? <ConversationOnlyNote /> : null}
       {needsProject && project.picker === null && project.clone === undefined ? (
         <p className="text-xs text-muted-foreground">
           {chosen?.reason ?? gt`No project is available on this machine.`}
@@ -297,7 +300,11 @@ function PendingHandoffRequest(props: {
           {project.clone ? (
             gt`Add project and move`
           ) : toLink === undefined ? (
-            <T>Move</T>
+            conversationOnly ? (
+              <T>Move conversation</T>
+            ) : (
+              <T>Move</T>
+            )
           ) : (
             <T>Link and move</T>
           )}
