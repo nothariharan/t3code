@@ -1,0 +1,810 @@
+[
+ {
+  "n": "c000",
+  "scenario": "dismissed-machine-clone-keeps-new-dialog.e2e.ts",
+  "before": "a03d9bce026ef11930b35e9855adc1cdb5ea6eb7",
+  "breaks": "37452eeaa37fa19f29f3aae0f488de7172dcaa4e",
+  "fix_parent": "a8bbc2b241d9b0f059ca6288079ed30a5d37dc86",
+  "fix": "f1568fae66f941327ea14f5d09c8b34ff799576f"
+ },
+ {
+  "n": "c001",
+  "scenario": "pending-read-image-shows-loading-frame.e2e.ts",
+  "before": "c03f84bcde5952a83242652308200a862411eed1",
+  "breaks": "5b11efe5df2f44741d2a89733ee49b00b753e5d1",
+  "fix_parent": "e242ed0e1ac7611abc2b23a24d4093924a0bbfba",
+  "fix": "cbc3057f590203372b2070afdc97368ccca82403"
+ },
+ {
+  "n": "c002",
+  "scenario": "undo-unpin-keeps-legacy-pin-position.e2e.ts",
+  "before": "9b98bd07ba461a32920f28a8929810fd097b28a7",
+  "breaks": "25d2239f9bbc55774b3b6750b733cb2204a138e6",
+  "fix_parent": "71217d718822a14e0cf79719a1c24e711af6bf54",
+  "fix": "bdbc06a6bd6461ee05bbde5b2a1b5c3b8482ac36"
+ },
+ {
+  "n": "c003",
+  "scenario": "changes-breakdown-follows-file-kind.e2e.ts",
+  "before": "43821388a9af0bdd2e41c36af31cbc859fba5a71",
+  "breaks": "49bab9936e7ea335c31508fa5b2b5ca1a9e1ccc3",
+  "fix_parent": "e573bc473e2a45cc414d430cc157760d1fbd4717",
+  "fix": "762f9972da6c4ffaaa4272b991125d44f009cebe"
+ },
+ {
+  "n": "c004",
+  "scenario": "changes-follows-in-place-branch-checkout.e2e.ts",
+  "before": "43821388a9af0bdd2e41c36af31cbc859fba5a71",
+  "breaks": "49bab9936e7ea335c31508fa5b2b5ca1a9e1ccc3",
+  "fix_parent": "29fc7fcb298bc92f6f43affed6860cf81a7270db",
+  "fix": "2aebafc6d30795ad9a0c897eda99a85aa254f43c"
+ },
+ {
+  "n": "c005",
+  "scenario": "composer-bom-fenced-thread-link.e2e.ts",
+  "before": "1e25ef9e5747c321af91b81ab3492b22c65a91da",
+  "breaks": "4e6924753cac26b904b76f59a44cff026914a132",
+  "fix_parent": "a4f7b1e8b71ca79934ddcdb2e39c5e457c773cf1",
+  "fix": "aed2db70ee8f6771bb40ad2c22c52e7c99f8500f"
+ },
+ {
+  "n": "c006",
+  "scenario": "queued-edit-uses-selected-model.e2e.ts",
+  "before": "f28dc8ee9486853733462a5589c61591ecb87279",
+  "breaks": "7271ea06a26af0c2ee64bba4f18c7fb3b7f22d5a",
+  "fix_parent": "3b3b662f3c601ba6ce3f2435c7b5e20e9d6841f1",
+  "fix": "d572ce9afef0aa8a3d08cf04d23918625f9f6820"
+ },
+ {
+  "n": "c007",
+  "scenario": "failed-commit-keeps-excluded-files.e2e.ts",
+  "before": "336a8c10c902050df093e9c290eac2298efca9e5",
+  "breaks": "05cc444a4ab31f527dbf36abd5b9a31cbc49bd47",
+  "fix_parent": "b4d93997eb707075b105ae35280bfc5f71e53224",
+  "fix": "b35358ee0741547c7a37d0da05da41081fd3ce35"
+ },
+ {
+  "n": "c008",
+  "scenario": "machine-switch-keeps-selected-models.e2e.ts",
+  "before": "79daf43c1cab9c9e74733eaf7b95e1926f237d96",
+  "breaks": "0bb6eaa546c91915efbd3f092088c694f3949709",
+  "fix_parent": "9c1dfbb5aaf3aab1a64a6bb4a98e06ad87fbdb81",
+  "fix": "0b489dada1f00db39c99074239c09c006f223aee"
+ },
+ {
+  "n": "c009",
+  "scenario": "terminal-file-uri-opens-its-exact-file.e2e.ts",
+  "before": "2432ee10c6c02a27a2a0dcf7c40a807faa213ef6",
+  "breaks": "1acee5b8bef71e2a5b32e0e7bd8ffba5f4240fff",
+  "fix_parent": "7e69e880b630ceb372e22a41987543d997771269",
+  "fix": "304cf149c8cb5e2c1ab921428773361752d7aff2"
+ },
+ {
+  "n": "c010",
+  "scenario": "terminal-hostname-file-link-opens-its-file.e2e.ts",
+  "before": "2432ee10c6c02a27a2a0dcf7c40a807faa213ef6",
+  "breaks": "1acee5b8bef71e2a5b32e0e7bd8ffba5f4240fff",
+  "fix_parent": "96290af4e0d74f5385b2e1886543ce62757827c5",
+  "fix": "46f3ab39f227467d62eeda595f043765816ef1fd"
+ },
+ {
+  "n": "c011",
+  "scenario": "citation-skips-ambiguous-project-files.e2e.ts",
+  "before": "80cccdcef3f22f00e25de5889bed2af9c80a3990",
+  "breaks": "3d6ece2b29f2c5b71a0b226af31d28d39440eaad",
+  "fix_parent": "5bd0616f0524d312e0ee4471ca96f11bbdcb261c",
+  "fix": "55880c41b401469225a63e8128f2119290a7ad32"
+ },
+ {
+  "n": "c012",
+  "scenario": "citation-skips-other-project-after-ambiguous-local-search.e2e.ts",
+  "before": "80cccdcef3f22f00e25de5889bed2af9c80a3990",
+  "breaks": "3d6ece2b29f2c5b71a0b226af31d28d39440eaad",
+  "fix_parent": "5bd0616f0524d312e0ee4471ca96f11bbdcb261c",
+  "fix": "55880c41b401469225a63e8128f2119290a7ad32"
+ },
+ {
+  "n": "c013",
+  "scenario": "pi-catalog-gap-keeps-chosen-model.e2e.ts",
+  "before": "6641231797754d91c105aa8ae637cc4ba79ae625",
+  "breaks": "a98bc6967659f53555ad9fdb409f2ef1ab4e4a4c",
+  "fix_parent": "e5b6c96a46a6c3d1bb5e249d5a40fcb533bd5e6a",
+  "fix": "506a0438a31733a16a7440919c16db54acd0c7ac"
+ },
+ {
+  "n": "c014",
+  "scenario": "secret-check-keeps-new-attempt-pending.e2e.ts",
+  "before": "977d613611be70026b3d8c960254268f5f71ac3d",
+  "breaks": "ee9e36c8b20e739f107bdbacea82d12f912d97b1",
+  "fix_parent": "67f3a66265fafbce4dc54046da0aa596b1f13e0b",
+  "fix": "5935157711bc7f8640946a9008e91b5590553bff"
+ },
+ {
+  "n": "c015",
+  "scenario": "changes-respects-scrolling-while-restoring.e2e.ts",
+  "before": "beaf28459b3d9283791e09b077ae9a0973837198",
+  "breaks": "f39c4405fabad4fa15b17b150d0e260db71577aa",
+  "fix_parent": "3c2bd929014b8b3e4d2f79cf2b89d6aac4722f1d",
+  "fix": "f3e735b5cf2d6c2f3a7a7894ebc8cf9a70bebce3"
+ },
+ {
+  "n": "c016",
+  "scenario": "changes-restores-the-end-of-the-diff.e2e.ts",
+  "before": "beaf28459b3d9283791e09b077ae9a0973837198",
+  "breaks": "f39c4405fabad4fa15b17b150d0e260db71577aa",
+  "fix_parent": "5f000e19420551a3ce6a102ec7390b759095074d",
+  "fix": "84ab3baef141fcce701af5c64feae8796682a685"
+ },
+ {
+  "n": "c017",
+  "scenario": "terminal-bare-filename-opens-its-location.e2e.ts",
+  "before": "497aac20f766fcfa704b93a5dfd9da8f8263c34b",
+  "breaks": "764c0475b5d98e60bdd01f5cd341c5cfbd55a2da",
+  "fix_parent": "aaf5b9c68e4fc8f820aae6c829791af55bfd27cd",
+  "fix": "2cb2fa13855e4348d704f7a887027e1124b79037"
+ },
+ {
+  "n": "c018",
+  "scenario": "branch-picker-sees-external-worktree.e2e.ts",
+  "before": "b35819caca83199aad1769f3f93f1c51888aaae4",
+  "breaks": "bc7fe11002aaa29a98d7429eb765765bc366b59d",
+  "fix_parent": "ffb42a0b7767374c59ff5a6665025abd47f0376c",
+  "fix": "fd4284d8b23529ef82495e499b173ce32670968b"
+ },
+ {
+  "n": "c019",
+  "scenario": "copied-items-within-numbered-list-keep-numbers.e2e.ts",
+  "before": "f56f27e6c9302c1cfde816fed44c5b71fab8a0a0",
+  "breaks": "093c317858f89e93899a9d3e34738a153295cc3e",
+  "fix_parent": "b6afe8109cdcbedad7e638e8e5f7343a0f4e7290",
+  "fix": "ff9efe89f6e793fed459d3d9c42f68450de78e95"
+ },
+ {
+  "n": "c020",
+  "scenario": "semicolon-csv-keeps-names-in-one-column.e2e.ts",
+  "before": "db0ae7b6e1b7f4ba03aaa191374556429b146f47",
+  "breaks": "3d9aeaf7570c71f19c51271dd55003cbd156d29a",
+  "fix_parent": "455ce056d44a169da2ee37f64c584f0c5f650869",
+  "fix": "f5a869789a26cea11ef3b2fa3665a4dc7a841893"
+ },
+ {
+  "n": "c021",
+  "scenario": "closing-untouched-browser-panel-floats-nothing.e2e.ts",
+  "before": "3238db7a867a4ad5931ebf03d6a771f7d57e3f81",
+  "breaks": "6fc2fb192c95dd0ae06e962b06217206884987ec",
+  "fix_parent": "3f7acd7e8b6c90947685154c26510eb7844e3be0",
+  "fix": "c66881ff2b69a9be002bcb15407f3cb09430548b"
+ },
+ {
+  "n": "c022",
+  "scenario": "copied-literal-markdown-sends-as-shown.e2e.ts",
+  "before": "ed0178487d710205c4af4949b845fcaecb3c33f3",
+  "breaks": "bf746695091e6051c0ccf088b7621f975d176b19",
+  "fix_parent": "b96a5110677c3ccd9c33ebcecbe7ff41f0789de1",
+  "fix": "3c77d3d64b88c283477b7fc2f186ab8ac3624f58"
+ },
+ {
+  "n": "c023",
+  "scenario": "branch-checkout-keeps-draft-workspace.e2e.ts",
+  "before": "852f53b801ac2ae71788780d89fd9c3ab340ce88",
+  "breaks": "c041761d89ef12b8659fc9bf3e98c26eb5140656",
+  "fix_parent": "c3f060f077eb680e453b63774b53aca9c5e5fb04",
+  "fix": "c1cce2e8c6f6ba6be22dd141b8efa8c42ec430b8"
+ },
+ {
+  "n": "c024",
+  "scenario": "branch-checkout-keeps-moved-draft-project.e2e.ts",
+  "before": "852f53b801ac2ae71788780d89fd9c3ab340ce88",
+  "breaks": "c041761d89ef12b8659fc9bf3e98c26eb5140656",
+  "fix_parent": "c3f060f077eb680e453b63774b53aca9c5e5fb04",
+  "fix": "c1cce2e8c6f6ba6be22dd141b8efa8c42ec430b8"
+ },
+ {
+  "n": "c025",
+  "scenario": "overlapping-image-pastes-keep-order.e2e.ts",
+  "before": "81f23426d4652ce1d45a87e2a1ab041d52a3c3a3",
+  "breaks": "ec01233fb653d935a8bea6784a694a4ac19bd55c",
+  "fix_parent": "cef95b6db91d75293489a5a0b42a59758d97a868",
+  "fix": "6f8144b5c46736b1860422e5549b36c62f319254"
+ },
+ {
+  "n": "c026",
+  "scenario": "closed-settings-stays-closed-on-forward.e2e.ts",
+  "before": "598296e8504d03f915cfac28fb8b6241289ae3b9",
+  "breaks": "2579c3c4dd25c2a8572af53724b7cd6e87643483",
+  "fix_parent": "751e6d7ca882d69fe884bd7f919a5f3637756dfb",
+  "fix": "065277a899d82979b7b431afd9586ec439693ee8"
+ },
+ {
+  "n": "c027",
+  "scenario": "terminal-ctrl-c-interrupts-split-startup-paste.e2e.ts",
+  "before": "7d9c365e173f2fcbe9e47feadc98c565370520e0",
+  "breaks": "8dba23e4206083c3736654bcd18996ae38e730f9",
+  "fix_parent": "316f8edd9c6b32182ed7cdd285c3b6cf12a4475b",
+  "fix": "9f5dc8d7ab9d0bc082cb5c34f5891a9c2093e3c0"
+ },
+ {
+  "n": "c028",
+  "scenario": "terminal-query-after-viewer-closes.e2e.ts",
+  "before": "7d9c365e173f2fcbe9e47feadc98c565370520e0",
+  "breaks": "8dba23e4206083c3736654bcd18996ae38e730f9",
+  "fix_parent": "41d5875e5de1e1e790fccb945369df23a1d8dd2d",
+  "fix": "a3a4592cf53e070aa4dc6f82f6c66ea977f03318"
+ },
+ {
+  "n": "c029",
+  "scenario": "issues-invalid-host-keeps-page.e2e.ts",
+  "before": "6ad58a84857803e3c47be4d1e8d49871dcf4dd5b",
+  "breaks": "60f7e5d9b17750f271c97986154bc632f560123e",
+  "fix_parent": "56e449ff58ab039f0873cd30b55453abb482614f",
+  "fix": "983654b3b2f7267a69e3d5d049d781aadbbc3166"
+ },
+ {
+  "n": "c030",
+  "scenario": "long-search-keeps-whole-characters.e2e.ts",
+  "before": "6ad58a84857803e3c47be4d1e8d49871dcf4dd5b",
+  "breaks": "60f7e5d9b17750f271c97986154bc632f560123e",
+  "fix_parent": "b2d51f35bb8b7ecda414e2f5f351ef192fa1d7c5",
+  "fix": "cb207e9f6065aabc8fbfeb5b18641eeeca3af475"
+ },
+ {
+  "n": "c031",
+  "scenario": "issues-refresh-ignores-stale-load-more.e2e.ts",
+  "before": "86863beedeffb7d932208fb65c27b6dc857f616b",
+  "breaks": "6ad58a84857803e3c47be4d1e8d49871dcf4dd5b",
+  "fix_parent": "71b92458bbefb92efb904deeb764768938c9b3db",
+  "fix": "9a3126cae0309c5929ae1253eaec1a4f252a433d"
+ },
+ {
+  "n": "c032",
+  "scenario": "issues-refresh-reads-new-azure-state.e2e.ts",
+  "before": "86863beedeffb7d932208fb65c27b6dc857f616b",
+  "breaks": "6ad58a84857803e3c47be4d1e8d49871dcf4dd5b",
+  "fix_parent": "86b5734cfc46db8e663d6d74f39b184c14101746",
+  "fix": "60e54867fcafd36a9a6340f627bd6e6e4b699635"
+ },
+ {
+  "n": "c033",
+  "scenario": "issues-retry-keeps-pending-environment.e2e.ts",
+  "before": "86863beedeffb7d932208fb65c27b6dc857f616b",
+  "breaks": "6ad58a84857803e3c47be4d1e8d49871dcf4dd5b",
+  "fix_parent": "e58d0e9f038dee7aef5f3ab9eb890031e1845b42",
+  "fix": "63899c16b959fe0c13ae5ab2b73a6c08268c145c"
+ },
+ {
+  "n": "c034",
+  "scenario": "issues-failed-refresh-keeps-loaded-comments.e2e.ts",
+  "before": "20501a0221312c225e505dd8f2aa88f0455cbda5",
+  "breaks": "85dcfa61cab4bfe70b73f94c09f0dfa135a4302d",
+  "fix_parent": "26b872b46a4dd7a96dd1aaab57bc5a4fb4cef25f",
+  "fix": "1d5ebe3f8e6ec7cec898269f14a1e054c084f280"
+ },
+ {
+  "n": "c035",
+  "scenario": "issues-refresh-discards-pending-older-comments.e2e.ts",
+  "before": "20501a0221312c225e505dd8f2aa88f0455cbda5",
+  "breaks": "85dcfa61cab4bfe70b73f94c09f0dfa135a4302d",
+  "fix_parent": "77f87ea4c191de3533567ee90ed67998b5ca4a5d",
+  "fix": "b648395fa5afe9b017252436f7328c58b787d56e"
+ },
+ {
+  "n": "c036",
+  "scenario": "issues-shortcut-toggles-right-panel.e2e.ts",
+  "before": "20501a0221312c225e505dd8f2aa88f0455cbda5",
+  "breaks": "85dcfa61cab4bfe70b73f94c09f0dfa135a4302d",
+  "fix_parent": "b3df47942a528f172065e7a1c04d07632d68a4ce",
+  "fix": "e3949714e3a513c0fa3a6eab0ea3c140f9c5399a"
+ },
+ {
+  "n": "c037",
+  "scenario": "usage-close-restores-focus-after-branch-picker.e2e.ts",
+  "before": "cf83da75a21ac8c51494602694fb92923a95bc64",
+  "breaks": "310baf7c99c9d5c4ac65aec63247bf450ca36544",
+  "fix_parent": "29a7f18eb677109648c601f7b63d5be3ce4a457f",
+  "fix": "6d1604c0484fa4a3d0f34880ef2ba59d64e6aa67"
+ },
+ {
+  "n": "c038",
+  "scenario": "usage-close-restores-focus-on-issues.e2e.ts",
+  "before": "cf83da75a21ac8c51494602694fb92923a95bc64",
+  "breaks": "310baf7c99c9d5c4ac65aec63247bf450ca36544",
+  "fix_parent": "29a7f18eb677109648c601f7b63d5be3ce4a457f",
+  "fix": "6d1604c0484fa4a3d0f34880ef2ba59d64e6aa67"
+ },
+ {
+  "n": "c039",
+  "scenario": "issue-link-picker-explains-older-remote-thread.e2e.ts",
+  "before": "a5090a75767dfaef311932e4a466e5fe2ee2f0f2",
+  "breaks": "b6a0fd6d62ad52b6c3a4496eab042c85e3804cba",
+  "fix_parent": "9a676f342a38e952a4d6b9e7551e7fccb1d028e8",
+  "fix": "679441f6b0f84ac10b58b9d5b779e58065425195"
+ },
+ {
+  "n": "c040",
+  "scenario": "issue-link-picker-finds-accented-thread.e2e.ts",
+  "before": "a5090a75767dfaef311932e4a466e5fe2ee2f0f2",
+  "breaks": "b6a0fd6d62ad52b6c3a4496eab042c85e3804cba",
+  "fix_parent": "22936ae66966252861a94c64d081c75f80feb2bd",
+  "fix": "732c03f410e6622fa721fdd018b6eab6004e3247"
+ },
+ {
+  "n": "c041",
+  "scenario": "project-monogram-keeps-tai-tham-stack.e2e.ts",
+  "before": "60c69524304c33994bef76819670d0c137669eaf",
+  "breaks": "4113f8fee575418d0a2c903f4a95b16c77e595c3",
+  "fix_parent": "9d6d77edb5f7834e36575472272108c6fbe7e566",
+  "fix": "068ec692ae3f98a35e77e0f27d1345b520b8385a"
+ },
+ {
+  "n": "c042",
+  "scenario": "thread-details-expanded-links-persist.e2e.ts",
+  "before": "c4419dadd91249d9eeff4a26c1098517e71736f0",
+  "breaks": "b111b6310ab55011e3500172377a770123c7b655",
+  "fix_parent": "0377811097f51762b89e58f7fe127b62c5fe2859",
+  "fix": "41e95b0c52e48079d00bc277f5985a8d87936d0d"
+ },
+ {
+  "n": "c043",
+  "scenario": "removed-image-failure-keeps-send.e2e.ts",
+  "before": "16d40942ac9db0745bcabbfe18f85fb6dcda89ae",
+  "breaks": "019e55bad5f9d5bea0ad69fe4b6a44f2c2ba52a9",
+  "fix_parent": "fd967044a8e7cedd0ec2e44e0b706968ba13f709",
+  "fix": "2e023e157f1e22b41fa9f8edbb5e5521d8e5383f"
+ },
+ {
+  "n": "c044",
+  "scenario": "closed-linked-thread-stays-closed-during-pairing.e2e.ts",
+  "before": "9294a9801e804646dbce0cad78fea1102e6c98ce",
+  "breaks": "1cb3a8c753047efc4fa00600105f5388de8fd7eb",
+  "fix_parent": "7ed41b7c238dc6e61c750d8fad806811e9fd1b6f",
+  "fix": "000ba180beef5c9491970b66c2d640032658696e"
+ },
+ {
+  "n": "c045",
+  "scenario": "linked-thread-retry-reads-again.e2e.ts",
+  "before": "9294a9801e804646dbce0cad78fea1102e6c98ce",
+  "breaks": "1cb3a8c753047efc4fa00600105f5388de8fd7eb",
+  "fix_parent": "000ba180beef5c9491970b66c2d640032658696e",
+  "fix": "5bd0616f0524d312e0ee4471ca96f11bbdcb261c"
+ },
+ {
+  "n": "c046",
+  "scenario": "linear-settings-name-another-team.e2e.ts",
+  "before": "fd108784cbb0d67359165b8606d0a3760e2af4d5",
+  "breaks": "b568fcbaa6f512c8d52d493a9c72d64397438a24",
+  "fix_parent": "27125d7d16829de92c2ede3d4cc905c30ed1ce33",
+  "fix": "b4277089795299da077e784f9f3432b3cc1c1c7d"
+ },
+ {
+  "n": "c047",
+  "scenario": "scheduled-task-base-branch-finds-fetched-refs.e2e.ts",
+  "before": "ffb42a0b7767374c59ff5a6665025abd47f0376c",
+  "breaks": "fd4284d8b23529ef82495e499b173ce32670968b",
+  "fix_parent": "0dd30d02616444af4e02c71628f0e2af49cfcd39",
+  "fix": "8246c8ffaddeeee3decb6ec59e5e04c4f953041f"
+ },
+ {
+  "n": "c048",
+  "scenario": "xlsx-other-tabs-work-after-a-sheet-timeout.e2e.ts",
+  "before": "380676302298e5515fd58cf02009e9961743db53",
+  "breaks": "25440f5bd5050e262bab4a01b21895f52476e3b7",
+  "fix_parent": "a75e74eb48d6bb7b758401bc85a8d24d9c690bfa",
+  "fix": "7ca670595c71ff636d84563145f5ce90e7e9e374"
+ },
+ {
+  "n": "c049",
+  "scenario": "workspace-default-keeps-unsubmitted-text.e2e.ts",
+  "before": "c1fbdf6cdbe1e16379beebf8658b12a0b8a84f70",
+  "breaks": "3b3f8808f43cd67a82e19cbdc5cfcefa7f8d56d4",
+  "fix_parent": "063c422ee10713705dd09e4e0aa9bba9ccedd4f5",
+  "fix": "4b3c79f01b59be903c779998fdcde16cd2cfba52"
+ },
+ {
+  "n": "c050",
+  "scenario": "closed-workflow-tab-reopens.e2e.ts",
+  "before": "8ff66fc563357110fdb79a0f7e3a64530b70fe29",
+  "breaks": "69c1d538265cc021538c8848f45d967a8b27cc17",
+  "fix_parent": "77d0753fd020d90b4f08645446ca9e07072f659c",
+  "fix": "5c42b2efe229fe9431104a94716f03deeca6a0db"
+ },
+ {
+  "n": "c051",
+  "scenario": "late-workflow-delete-keeps-current-file.e2e.ts",
+  "before": "8ff66fc563357110fdb79a0f7e3a64530b70fe29",
+  "breaks": "69c1d538265cc021538c8848f45d967a8b27cc17",
+  "fix_parent": "e4134b7a6a9894eb992b9decc713917d396efb86",
+  "fix": "1b3e6101d838568b326a95ad97864dccb2cab4d8"
+ },
+ {
+  "n": "c052",
+  "scenario": "workflow-definition-follows-disk-after-undo.e2e.ts",
+  "before": "8ff66fc563357110fdb79a0f7e3a64530b70fe29",
+  "breaks": "69c1d538265cc021538c8848f45d967a8b27cc17",
+  "fix_parent": "772e3d4d694ca689c8e7e4f089358177ad4ea167",
+  "fix": "46a13b949dcd8d63842a7a7c7ae8d830ac662c0b"
+ },
+ {
+  "n": "c053",
+  "scenario": "workflow-panel-toggle-keeps-selected-run.e2e.ts",
+  "before": "8ff66fc563357110fdb79a0f7e3a64530b70fe29",
+  "breaks": "69c1d538265cc021538c8848f45d967a8b27cc17",
+  "fix_parent": "ec8a72cf220b72bf8a3053ee5f16acbe572debb3",
+  "fix": "dec756c46016a012e8991e6f0a2d1cf4dedd21cb"
+ },
+ {
+  "n": "c054",
+  "scenario": "auto-machine-uses-destination-workspace.e2e.ts",
+  "before": "c89ca0a2f2c1d996d9b461568860991febaca04f",
+  "breaks": "a3323d4a433a1a4d074e402083df15c63db1a32c",
+  "fix_parent": "d6b35930309a142f42219ec53d5a6e1a88f7f62a",
+  "fix": "bf27eb196aad5962a2b418dba2f76f663279ccf5"
+ },
+ {
+  "n": "c055",
+  "scenario": "rendered-markdown-keeps-reading-position.e2e.ts",
+  "before": "a09738fb435120d08707db0142ca55b3b7b5c7ec",
+  "breaks": "fb4558d77d0437a056bdd1604a48b47b3f5db069",
+  "fix_parent": "77cd243e6b5a09fa6e6bfc124bce19276ca74f65",
+  "fix": "9c4ab6d47ad340f8286be083b26e18333fe96d1e"
+ },
+ {
+  "n": "c056",
+  "scenario": "saved-font-allows-escape.e2e.ts",
+  "before": "98d940f6b202e63619c152072b1a88af1ce94eeb",
+  "breaks": "c39c21f870fa75b51c11ef9bec67fcd1a96dc14a",
+  "fix_parent": "6d1604c0484fa4a3d0f34880ef2ba59d64e6aa67",
+  "fix": "2c5e689b69baf2732c12071eb119c14d54de597c"
+ },
+ {
+  "n": "c057",
+  "scenario": "adding-folder-keeps-current-thread.e2e.ts",
+  "before": "14cc3d1d38e42040a247a506d2a5586087b3adda",
+  "breaks": "83a7c75b88b45c8076a0c42cd442bed3b243f6a0",
+  "fix_parent": "da0636af9445898434d5fc8b85b3622e38b722ac",
+  "fix": "057a419ab468ec35fff41c0d7ca379eb8c7a7f8f"
+ },
+ {
+  "n": "c058",
+  "scenario": "slow-added-project-takes-the-draft.e2e.ts",
+  "before": "14cc3d1d38e42040a247a506d2a5586087b3adda",
+  "breaks": "83a7c75b88b45c8076a0c42cd442bed3b243f6a0",
+  "fix_parent": "bb77349e6dbbb74f1b075d90a760b18208446070",
+  "fix": "d5e6c77bddf9a80e468b473cf7be0e66039b19d3"
+ },
+ {
+  "n": "c059",
+  "scenario": "workflow-panels-restore-the-right-focus-target.e2e.ts",
+  "before": "605980d3971aa4f28257f9051019a7d033ba6569",
+  "breaks": "8987ba39d496ade970f27f7fcf04ffe6d09121f1",
+  "fix_parent": "33ce5713b461f14893a054414e8bc5cdc10c6955",
+  "fix": "a989ee859b65e5cf8008ce84e1981f36ca98e517"
+ },
+ {
+  "n": "c060",
+  "scenario": "terminal-paste-keeps-input-from-other-client-out.e2e.ts",
+  "before": "41d5875e5de1e1e790fccb945369df23a1d8dd2d",
+  "breaks": "a3a4592cf53e070aa4dc6f82f6c66ea977f03318",
+  "fix_parent": "b1360538c1c8a01329c2bc816a8a45a7fc325517",
+  "fix": "7d8c03fd999467843c70178fe655e05eeab2aeb5"
+ },
+ {
+  "n": "c061",
+  "scenario": "failed-pr-checkout-keeps-unsent-prompt.e2e.ts",
+  "before": "8bf40d6c61402f6e3cab43c1252e4cece4f752fd",
+  "breaks": "001fa3e1ba65b8e405f5c3d9e97de8a76939d4bf",
+  "fix_parent": "c959fac84c387613068e5b97c25501e1e0badbd9",
+  "fix": "236202ad5f627ea82ef672dc6df235f0ae6f6335"
+ },
+ {
+  "n": "c062",
+  "scenario": "pr-checkout-keeps-moved-draft-branch.e2e.ts",
+  "before": "c959fac84c387613068e5b97c25501e1e0badbd9",
+  "breaks": "236202ad5f627ea82ef672dc6df235f0ae6f6335",
+  "fix_parent": "ee5b8469be04c8ec11c3016e7fdbdd1047082155",
+  "fix": "da0c24365825d354ee51167d8d6686737ee542e7"
+ },
+ {
+  "n": "c063",
+  "scenario": "failed-new-branch-commit-keeps-excluded-files.e2e.ts",
+  "before": "b4d93997eb707075b105ae35280bfc5f71e53224",
+  "breaks": "b35358ee0741547c7a37d0da05da41081fd3ce35",
+  "fix_parent": "002594adbe66ba5277451c763a4dba33a7c8d303",
+  "fix": "1d2a9b52770bfc96f6b42ed6a84a66b79aeffaf8"
+ },
+ {
+  "n": "c064",
+  "scenario": "auto-machine-keeps-new-base.e2e.ts",
+  "before": "d6b35930309a142f42219ec53d5a6e1a88f7f62a",
+  "breaks": "bf27eb196aad5962a2b418dba2f76f663279ccf5",
+  "fix_parent": "f3e735b5cf2d6c2f3a7a7894ebc8cf9a70bebce3",
+  "fix": "59b69dff531acd79127c859e0c4268b4a9350bab"
+ },
+ {
+  "n": "c065",
+  "scenario": "side-panel-tab-drag-stays-with-its-thread.e2e.ts",
+  "before": "4d6946278dd6bcbe3b58bad179a9f586bb6eee31",
+  "breaks": "ddcc48f21e0dcca3b9e9a98093580d622f7fc923",
+  "fix_parent": "f0471c8639b48e3ab78965480541502da1f638f7",
+  "fix": "caec30f8557f125597fce10899c87ca0bf290a02"
+ },
+ {
+  "n": "c066",
+  "scenario": "workflow-step-time-follows-app-language.e2e.ts",
+  "before": "63a712628fa4801f25047f06cdb59fa29d6bf227",
+  "breaks": "0f9d4039ed771be8329e7cf75d96ad6aabccf0b2",
+  "fix_parent": "10342ef2696dba656bf41287aac061dee9d083c9",
+  "fix": "39c7e3759e6858f29a404b3ba5b791a589f0c9a9"
+ },
+ {
+  "n": "c067",
+  "scenario": "large-log-keeps-reading-position-after-line-link.e2e.ts",
+  "before": "93955ac9bd0d883c1deb87b61941fccf7ea3f4e7",
+  "breaks": "1356a26ebad100c994cca3f6aea406ea5901658c",
+  "fix_parent": "cf4a35f7a7af70bee7844a7de62b094d4992fc26",
+  "fix": "1f6fe0afbf5262b9913bdc531a323d86628e69dc"
+ },
+ {
+  "n": "c068",
+  "scenario": "rtf-page-break-before-persists.e2e.ts",
+  "before": "9a9cfe29103d5547076f2b938d787982105f42d5",
+  "breaks": "658b56d34584fc238bf2d831a5fc26effd520378",
+  "fix_parent": "7ca670595c71ff636d84563145f5ce90e7e9e374",
+  "fix": "5ac8f4aaae0b4ec443213ec07332ceb56195d920"
+ },
+ {
+  "n": "c069",
+  "scenario": "thread-details-agent-tasks-follows-language.e2e.ts",
+  "before": "5beea72ebaf799c850cc2c0e64422afd4bfa428d",
+  "breaks": "95c949c9633380858dbe413c728a69b1c0542bbe",
+  "fix_parent": "db25e20bf334c4d8445e3dee963626cd0aa8eb2c",
+  "fix": "ab9d039ae87eb2244f3ab6537519d787dae61c6a"
+ },
+ {
+  "n": "c070",
+  "scenario": "odt-preview-list-start.e2e.ts",
+  "before": "f771ee89a4f9553647a802c175f68421c19a5000",
+  "breaks": "e70368d582ac5c5d7d966a39eaf7e81d84aeb417",
+  "fix_parent": "34ebf307f79e9d6e967720d6c0d722dc4959a8fa",
+  "fix": "972414cdaefc35831aa654e3a3f78af94baf26ef"
+ },
+ {
+  "n": "c071",
+  "scenario": "epub-narration-reports-playback-error.e2e.ts",
+  "before": "aee6cf558dce75e8b2fb234b976635e5bcb38345",
+  "breaks": "f22ff0003be5868509dc874bd58c21a2666c86ee",
+  "fix_parent": "ddeb226831a3cbca8d6d07f362e9c55f82b41eab",
+  "fix": "153f9cf70733a82052930c532be933f9948ac547"
+ },
+ {
+  "n": "c072",
+  "scenario": "stash-enter-restores-highlighted-prompt.e2e.ts",
+  "before": "37fdaf045cae337e3b90bfab76b187c1a018293f",
+  "breaks": "0276302ba72ad7d4602c0c793573b638bb86db44",
+  "fix_parent": "4e8bee3c501ed60dad758bdc28f9d8a668cf6619",
+  "fix": "6bdd71850461f7e08450ee92702eb28db1446fb6"
+ },
+ {
+  "n": "c073",
+  "scenario": "scheduled-task-base-branch-keeps-search-pending.e2e.ts",
+  "before": "a1ab5f44ca0bbeacfbf8d2fe06c8fd80778e33fd",
+  "breaks": "12f36ffc30a07a1149e60be31e3130473a387fd4",
+  "fix_parent": "889bbe0ffe89e3e2e4cb9f1e2b7d8f539e5dfbec",
+  "fix": "d4e1724ba2555fc78c5932b0850e8ccfe331fc1b"
+ },
+ {
+  "n": "c074",
+  "scenario": "pull-request-filters-keep-whole-graphemes.e2e.ts",
+  "before": "790011923aa22b355692451796809d67b3e8c5e9",
+  "breaks": "826ca1d231e5e76087bdcdb2cd51aad66546be37",
+  "fix_parent": "3067c4984715c28dfcd7eb85b434535ad210d8b5",
+  "fix": "84cb0f411a33906df112c3697f9052460ab30d9d"
+ },
+ {
+  "n": "c075",
+  "scenario": "notebook-recognizes-julia-kernel.e2e.ts",
+  "before": "7df779833d84aa970028ded68d1f7706633e7089",
+  "breaks": "c6bc2269979a990620f88aab247dbbed38baa9b0",
+  "fix_parent": "ed60abf9a41456bdf7caef39b15c35ff4376220d",
+  "fix": "a227ce2a6257ca3dae215c2962718a5357ea554c"
+ },
+ {
+  "n": "c076",
+  "scenario": "annotated-image-download-uses-new-format.e2e.ts",
+  "before": "00394b3ae368e6e571ab1016441faab800ffa57e",
+  "breaks": "ee961f64c8f8b90ae4efdd464ed22fb8ee9db667",
+  "fix_parent": "b651c65ab4ae722f2f21dbfccea5d312ae159ea0",
+  "fix": "742e3534a9b8040953a5e1cce8b16868e16e3a0d"
+ },
+ {
+  "n": "c077",
+  "scenario": "first-stroke-blocks-gallery-navigation.e2e.ts",
+  "before": "00394b3ae368e6e571ab1016441faab800ffa57e",
+  "breaks": "ee961f64c8f8b90ae4efdd464ed22fb8ee9db667",
+  "fix_parent": "39f75bc90baa5e0a689b66daea44dd1ff5a6e80a",
+  "fix": "a0ec8059d3c9a7bc978860d29c2330e47807818c"
+ },
+ {
+  "n": "c078",
+  "scenario": "sidebar-drag-escape-announces-cancellation.e2e.ts",
+  "before": "d7a8b574be2a528d209e3a8668f7e7a383672c53",
+  "breaks": "3952ee33ec518cf822dbe1b111f9272808692a87",
+  "fix_parent": "2edd31c381338b62e5786b2611c353360c008793",
+  "fix": "13bd35c7cc355e605e88f476065ef0f5146c1ae1"
+ },
+ {
+  "n": "c079",
+  "scenario": "handoff-picks-project-on-linked-machine.e2e.ts",
+  "before": "3f63afc1f80ff2ce5b79dbe14f891694eed41078",
+  "breaks": "571203911c8612d9756752b45186ab7d03609001",
+  "fix_parent": "082b7b96bf2923445bea8eaa99081de70605e20f",
+  "fix": "af4208eb0a13422ea57bb58032ba99b6670426d4"
+ },
+ {
+  "n": "c080",
+  "scenario": "notebook-saved-output-keeps-terminal-controls-hidden.e2e.ts",
+  "before": "752b9f39cfff7d701c262812f1ef26c8a3e642eb",
+  "breaks": "04a84ecd0e6e0748ccc10d3baaa0a1b29e5b03d0",
+  "fix_parent": "4b8199987cb63f82912b8f3dbe9de6a96cdb057b",
+  "fix": "6be435d6175d5012ab2845c7e9cc17b49a3ca42a"
+ },
+ {
+  "n": "c081",
+  "scenario": "workflow-mixed-line-endings-undo-clears-unsaved-changes.e2e.ts",
+  "before": "772e3d4d694ca689c8e7e4f089358177ad4ea167",
+  "breaks": "46a13b949dcd8d63842a7a7c7ae8d830ac662c0b",
+  "fix_parent": "eec16a099a84bd53bb58d1e9105a54c1ab4bb04d",
+  "fix": "14b32cce64bbe5f36ea0b6e7f66509c21e0f9d96"
+ },
+ {
+  "n": "c082",
+  "scenario": "reopen-closed-tab-finds-older-settled-thread.e2e.ts",
+  "before": "a45c42d4b3089b11e4a6d7ce5075090f3089140a",
+  "breaks": "1e6e7d745a43e162e96dfc960340a09e3af0f569",
+  "fix_parent": "2fefecdc5074739934dd87a4be5b097b6095d7ad",
+  "fix": "fb8873cea7368ed7e9cd942953d996e6b06e74e4"
+ },
+ {
+  "n": "c083",
+  "scenario": "workflow-run-reopens-on-first-toggle.e2e.ts",
+  "before": "a5a39fa84085ed6faa46f644f304d379a19da7e4",
+  "breaks": "36983d658ea3e22270a88a1c0d566db84d40d7a7",
+  "fix_parent": "3249d18d548c284b9247ea3bab20befe5541b6df",
+  "fix": "00eae4b899f99541a3cadb8aa7e06f0db8465f73"
+ },
+ {
+  "n": "c084",
+  "scenario": "reload-before-side-chat-retry.e2e.ts",
+  "before": "acb45eb218c737d11db1b91e186b8ef7cf12d2c7",
+  "breaks": "401585c314a0e9e42a8911268e66c68fb50ca43f",
+  "fix_parent": "8e50a533727090b1f40fc9f0198091bbb85ed024",
+  "fix": "61de182e538a8c6d5cd965b208623a0d0321b7a1"
+ },
+ {
+  "n": "c085",
+  "scenario": "closing-editor-retries-latest-autosave.e2e.ts",
+  "before": "e0064f86030320d3f370da4e4160919eef5f3a2f",
+  "breaks": "b5c30ad04a1c212167489dd4023a86427d9b9e07",
+  "fix_parent": "5ac8f4aaae0b4ec443213ec07332ceb56195d920",
+  "fix": "4b8199987cb63f82912b8f3dbe9de6a96cdb057b"
+ },
+ {
+  "n": "c086",
+  "scenario": "finished-workspace-move-keeps-new-dialog.e2e.ts",
+  "before": "76c866122b92fb01ee8fd5b205898ced2b2ad4b5",
+  "breaks": "cb1ea9a21331e4430b6dd69df8198d771c02a092",
+  "fix_parent": "9a46fb5e67f31d1ede72219b696789633881deaf",
+  "fix": "6b6e4a5a4a36c261f0dc4499fe943efed26e147f"
+ },
+ {
+  "n": "c087",
+  "scenario": "first-commit-updates-worktree-draft.e2e.ts",
+  "before": "b64cbc65f460a09632397e4811187f9e02a719e3",
+  "breaks": "e97a6990bbc94386a8de6176f05dacb50af633d5",
+  "fix_parent": "7f08ea65b3125d63cceffe134e346fa729cd462e",
+  "fix": "69155fccd4a5b5405fdeacaf771ffe6fe0175594"
+ },
+ {
+  "n": "c088",
+  "scenario": "renamed-gzip-tar-keeps-archive-entries.e2e.ts",
+  "before": "e97a6990bbc94386a8de6176f05dacb50af633d5",
+  "breaks": "ed4188ec64f083d29c8ebdfa5d8249014e810310",
+  "fix_parent": "02fab0a687404a6b78a92176de9989ca8534ee49",
+  "fix": "a53d155cd3499e9b49b4732f845f626200422882"
+ },
+ {
+  "n": "c089",
+  "scenario": "returning-to-draft-finds-new-tracked-repository.e2e.ts",
+  "before": "7f08ea65b3125d63cceffe134e346fa729cd462e",
+  "breaks": "69155fccd4a5b5405fdeacaf771ffe6fe0175594",
+  "fix_parent": "4905a43a3c5a346d081212e5e419c9f477c2c0f2",
+  "fix": "c45cc638533dd3e4d6cbcecf6db5347c8661f313"
+ },
+ {
+  "n": "c090",
+  "scenario": "rtf-empty-page-break-group-keeps-paragraph.e2e.ts",
+  "before": "7ca670595c71ff636d84563145f5ce90e7e9e374",
+  "breaks": "5ac8f4aaae0b4ec443213ec07332ceb56195d920",
+  "fix_parent": "51dfab952c72e7a7da9f5a2cf3e0d3649fe651a9",
+  "fix": "824808751c166679ba2301527d8c5095ecb542a6"
+ },
+ {
+  "n": "c091",
+  "scenario": "rtf-grouped-page-break-keeps-following-paragraph.e2e.ts",
+  "before": "7ca670595c71ff636d84563145f5ce90e7e9e374",
+  "breaks": "5ac8f4aaae0b4ec443213ec07332ceb56195d920",
+  "fix_parent": "8bb108ae528e6b4da3265d47411bfe306e89edac",
+  "fix": "cbc90f205faff3bb3eaf26053a83cee4684434fa"
+ },
+ {
+  "n": "c092",
+  "scenario": "docx-contents-link-stays-cancelled-after-returning.e2e.ts",
+  "before": "fe6b58839f95d201ad7772cb10117d653b88f7c4",
+  "breaks": "b2d430e7b19da051ffcd9c271c3d343e5f7e45f5",
+  "fix_parent": "c5bbe5b3b04dedaba19b0e0cf2315970d6d56567",
+  "fix": "a4a4332704e70ba03a3d8c48b2d54aa91fd512df"
+ },
+ {
+  "n": "c093",
+  "scenario": "history-reveals-thread-after-pull-requests.e2e.ts",
+  "before": "dbc5fe708254f0f517ec8720c831e56e0e5cdca4",
+  "breaks": "c5832caf0305c709826e6fb65eba923555251a0f",
+  "fix_parent": "b2d430e7b19da051ffcd9c271c3d343e5f7e45f5",
+  "fix": "ccecc0ab8934db7c0820bbab34db9fd1359ed0d0"
+ },
+ {
+  "n": "c094",
+  "scenario": "dmg-lists-files-after-an-empty-volume.e2e.ts",
+  "before": "62c98d9d50631f8b29c6eada597fd7425e219884",
+  "breaks": "d5fe4380365093d70802eaaff5f2e07ad148a691",
+  "fix_parent": "0ccc538df5376d612b7294485a6ee224c2870855",
+  "fix": "fe016ced2d7cf2088763d82d1746a2709ce0890d"
+ },
+ {
+  "n": "c095",
+  "scenario": "successful-autosave-clears-outdated-save-error.e2e.ts",
+  "before": "0becaf00e829310d6a483e6c59ee2d00ab7b7d5f",
+  "breaks": "ed60abf9a41456bdf7caef39b15c35ff4376220d",
+  "fix_parent": "cc050e021a906a3ad04e9d823de0fd76bbe333f8",
+  "fix": "b361513bf7f6b60e3b445b363fd353fdb4ece02c"
+ },
+ {
+  "n": "c096",
+  "scenario": "markdown-file-link-after-bare-anchor.e2e.ts",
+  "before": "059360828da0658c57f0a0bf6164a7fff6460581",
+  "breaks": "0f995c7f714037b9edb713cf2f3fe6173279e139",
+  "fix_parent": "86eb0c2f93eb0c4eea792c920b62c19bad176c63",
+  "fix": "4b6e4b425aa17e74ba4391ebcae75fa1a6375cd6"
+ },
+ {
+  "n": "c097",
+  "scenario": "xlsx-link-to-merge-keeps-arrow-navigation-visible.e2e.ts",
+  "before": "cc5bc753897bfd06e4127ae58480d7eda5ebe378",
+  "breaks": "52b33a5e2a0ac24611b9b0ba27ac02ee170119c3",
+  "fix_parent": "cb953d521f9786c24b8521330714840e3a446fcb",
+  "fix": "8e685b0d1efa5ccb7e353e885af3012448c9a603"
+ },
+ {
+  "n": "c098",
+  "scenario": "dmg-lists-files-after-an-unreadable-catalog.e2e.ts",
+  "before": "0ccc538df5376d612b7294485a6ee224c2870855",
+  "breaks": "fe016ced2d7cf2088763d82d1746a2709ce0890d",
+  "fix_parent": "193196e071ecdd814bbe586d3cb67620f3d9ddcd",
+  "fix": "da4eae1e64ccaecf2ea57ca791b067bfc8c3fa44"
+ },
+ {
+  "n": "c099",
+  "scenario": "queued-diff-comment-follows-quoted-line.e2e.ts",
+  "before": "63071628ce8cbdf8023971931117e27447411a14",
+  "breaks": "30501282d6032a6a8559eff720fd706da1ed10c5",
+  "fix_parent": "2f54ed5f8631fbfd4e2d18c717703df6f6c14253",
+  "fix": "10e01ce3deaae824beca2a3ea009826bee2837eb"
+ },
+ {
+  "n": "c100",
+  "scenario": "home-link-keeps-open-draft-in-history.e2e.ts",
+  "before": "bde3b7372e2f0a78a41bcf7041e8e4c277694d5b",
+  "breaks": "96c6ba208955336e6b230b75474db45d8db8ac05",
+  "fix_parent": "6764796ffcc321400ace04d75259d22f985c154d",
+  "fix": "e04dc40ae1476d1043405066c362848c4d1cc681"
+ }
+]

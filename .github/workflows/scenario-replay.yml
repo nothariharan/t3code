@@ -1,0 +1,57 @@
+name: Scenario replay
+on:
+  push:
+    branches: [scenario-replay]
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      cases: ${{ steps.c.outputs.cases }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: echo "cases=$(jq -c --argjson only "$(cat only.json)" 'map(select(($only|length)==0 or (.n as $n|$only|index($n))))' cases.json)" >> "$GITHUB_OUTPUT"
+  replay:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        case: ${{ fromJson(needs.list.outputs.cases) }}
+    name: ${{ matrix.case.n }}
+    steps:
+      - name: Checkout
+        run: |
+          git init -q .
+          git remote add origin https://github.com/pingdotgg/t3code.git
+          git fetch -q --no-tags --depth=1 origin ${{ matrix.case.fix }} ${{ matrix.case.fix_parent }} ${{ matrix.case.breaks }} ${{ matrix.case.before }}
+          git checkout -q --detach ${{ matrix.case.fix }}
+      - uses: ./.github/actions/setup-ci-deps
+        with:
+          save-pnpm-store: "false"
+      - name: Browser
+        working-directory: scripts
+        run: node node_modules/playwright-core/cli.js install --with-deps chromium
+      - name: Replay
+        env:
+          SCENARIO: scripts/scenarios/${{ matrix.case.scenario }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          run() {
+            code=0
+            node scripts/prove-scenario.ts "$SCENARIO" --base "$2" --head "$3" --target web > "$RUNNER_TEMP/out/$1.log" 2>&1 || code=$?
+            echo "$1 exit=$code"
+            cp scripts/.e2e/prove/proof.json "$RUNNER_TEMP/out/$1.json" 2>/dev/null || tail -40 "$RUNNER_TEMP/out/$1.log"
+          }
+          run fix ${{ matrix.case.fix_parent }} ${{ matrix.case.fix }}
+          run break ${{ matrix.case.breaks }} ${{ matrix.case.before }}
+          for f in fix break; do jq -r '.verdict' "$RUNNER_TEMP/out/$f.json" || true; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.case.n }}
+          path: ${{ runner.temp }}/out
