@@ -1,0 +1,63 @@
+name: Scenario picks
+on:
+  push:
+    branches: [scenario-picks]
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      cases: ${{ steps.c.outputs.cases }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: echo "cases=$(jq -c . picks.json)" >> "$GITHUB_OUTPUT"
+  picks:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        case: ${{ fromJson(needs.list.outputs.cases) }}
+    name: ${{ matrix.case.n }}
+    steps:
+      - name: Checkout
+        run: |
+          git init -q .
+          git remote add origin https://github.com/pingdotgg/t3code.git
+          git fetch -q --no-tags --depth=1 origin ${{ matrix.case.breaks }} ${{ matrix.case.before }}
+          git checkout -q --detach ${{ matrix.case.breaks }}
+      - uses: ./.github/actions/setup-ci-deps
+        with:
+          save-pnpm-store: "false"
+      - name: Browser
+        working-directory: scripts
+        run: node node_modules/playwright-core/cli.js install --with-deps chromium
+      - name: Run
+        env:
+          PICKS: ${{ matrix.case.scenarios }}
+          E2E_TELEMETRY_DISABLED: "1"
+        run: |
+          O="$RUNNER_TEMP/out"; mkdir -p "$O"; ROOT="$PWD"
+          git worktree add -q --detach "$ROOT-before" ${{ matrix.case.before }}
+          (cd "$ROOT-before" && vp i > "$O/install.log" 2>&1)
+          cd scripts
+          side() { # name appdir files...
+            n=$1; app=$2; shift 2
+            T3_SCENARIO_APP_DIR="$app" node_modules/.bin/e2e run "$@" --target web --output ".e2e/$n" > "$O/$n.log" 2>&1 || true
+            cp ".e2e/$n/report.json" "$O/$n.json" || tail -30 "$O/$n.log"
+          }
+          files=(); for s in $PICKS; do files+=("scenarios/$s"); done
+          side after1 "$ROOT" "${files[@]}"; side before1 "$ROOT-before" "${files[@]}"
+          st() { jq -r '.run.results[]|select((.attempts|length)>0)|[(.file // .path // (.titlePath|join(" > "))), .attempts[-1].status, (.attempts[-1].error.code // "")]|@tsv' "$O/$1.json" 2>/dev/null | sort; }
+          st after1 > "$O/after1.tsv" || true; st before1 > "$O/before1.tsv" || true
+          jq -c '.run.results[0]|del(.attempts)' "$O/after1.json" || true
+          paste "$O/before1.tsv" "$O/after1.tsv" | cut -c1-300
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.case.n }}
+          path: ${{ runner.temp }}/out

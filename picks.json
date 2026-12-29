@@ -1,0 +1,8 @@
+[
+ {
+  "n": "c060",
+  "before": "41d5875e5de1e1e790fccb945369df23a1d8dd2d",
+  "breaks": "a3a4592cf53e070aa4dc6f82f6c66ea977f03318",
+  "scenarios": "archive-lists-thread-archived-elsewhere.e2e.ts closed-linked-thread-stays-closed-during-pairing.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts idle-terminal-label-follows-language.e2e.ts linked-thread-retry-reads-again.e2e.ts pending-terminal-input-follows-language-change.e2e.ts queued-edit-keeps-thread-mention.e2e.ts terminal-bare-filename-opens-its-location.e2e.ts terminal-closed-elsewhere-leaves-drawer.e2e.ts terminal-drags-tmux-pane-divider.e2e.ts terminal-file-uri-opens-its-exact-file.e2e.ts terminal-hostname-file-link-opens-its-file.e2e.ts terminal-large-paste-reaches-program.e2e.ts terminal-numlock-off-keypad-navigates.e2e.ts terminal-program-background-repaints-screen.e2e.ts terminal-query-after-viewer-closes.e2e.ts terminal-reports-focus-while-enabled.e2e.ts terminal-shows-startup-failure.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts"
+ }
+]
