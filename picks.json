@@ -1,8 +1,296 @@
 [
  {
+  "n": "c036",
+  "before": "20501a0221312c225e505dd8f2aa88f0455cbda5",
+  "breaks": "85dcfa61cab4bfe70b73f94c09f0dfa135a4302d",
+  "scenarios": "browser-tab-follows-page-title.e2e.ts command-output-keeps-literal-json.e2e.ts copied-list-tail-keeps-its-numbers.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts edit-from-here-keeps-thread-mention.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts ident-diff-expands-unchanged-lines.e2e.ts machine-switch-keeps-selected-models.e2e.ts mention-finds-older-linked-thread.e2e.ts ods-time-cell-shows-its-value.e2e.ts panel-conditioned-enter-still-sends.e2e.ts queued-edit-keeps-thread-mention.e2e.ts removed-environment-closes-its-toasts.e2e.ts saved-file-shows-external-edit.e2e.ts terminal-bare-filename-opens-its-location.e2e.ts terminal-drags-tmux-pane-divider.e2e.ts terminal-file-uri-opens-its-exact-file.e2e.ts terminal-program-background-repaints-screen.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts"
+ },
+ {
+  "n": "c040",
+  "before": "a5090a75767dfaef311932e4a466e5fe2ee2f0f2",
+  "breaks": "b6a0fd6d62ad52b6c3a4496eab042c85e3804cba",
+  "scenarios": "archive-lists-thread-archived-elsewhere.e2e.ts copied-email-link-keeps-its-address.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts edit-from-here-keeps-thread-mention.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts mention-finds-older-linked-thread.e2e.ts opencode-background-result-wakes-thread.e2e.ts panel-conditioned-enter-still-sends.e2e.ts queued-edit-keeps-thread-mention.e2e.ts terminal-hostname-file-link-opens-its-file.e2e.ts thread-find-large-row.e2e.ts thread-find-paint-bound.e2e.ts thread-opens-by-link.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts"
+ },
+ {
+  "n": "c047",
+  "before": "ffb42a0b7767374c59ff5a6665025abd47f0376c",
+  "breaks": "fd4284d8b23529ef82495e499b173ce32670968b",
+  "scenarios": "branch-picker-sees-external-worktree.e2e.ts cancelled-worktree-setup-removes-its-worktree.e2e.ts file-picker-keeps-newer-file.e2e.ts issue-link-picker-finds-accented-thread.e2e.ts orphan-worktree-cleanup-refreshes-size.e2e.ts"
+ },
+ {
+  "n": "c049",
+  "before": "c1fbdf6cdbe1e16379beebf8658b12a0b8a84f70",
+  "breaks": "3b3f8808f43cd67a82e19cbdc5cfcefa7f8d56d4",
+  "scenarios": "distinct-same-size-pasted-images-both-attach.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts held-scheduled-occurrence.e2e.ts panel-conditioned-enter-still-sends.e2e.ts stopped-question-keeps-preparing-image.e2e.ts"
+ },
+ {
+  "n": "c050",
+  "before": "8ff66fc563357110fdb79a0f7e3a64530b70fe29",
+  "breaks": "69c1d538265cc021538c8848f45d967a8b27cc17",
+  "scenarios": "acp-location-only-update-names-edited-file.e2e.ts browser-search-engine-read-only-in-project.e2e.ts citation-skips-other-project-after-ambiguous-local-search.e2e.ts cited-file-tooltip-keeps-size-after-search.e2e.ts command-output-keeps-literal-json.e2e.ts issues-retry-keeps-pending-environment.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts linear-settings-name-another-team.e2e.ts notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts panel-conditioned-enter-still-sends.e2e.ts removed-environment-closes-its-toasts.e2e.ts removing-environment-clears-permission-notice.e2e.ts restored-settings-directory-stays-live.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts terminal-bare-filename-opens-its-location.e2e.ts terminal-drags-tmux-pane-divider.e2e.ts thread-find-matches-file-line-range.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts"
+ },
+ {
+  "n": "c054",
+  "before": "c89ca0a2f2c1d996d9b461568860991febaca04f",
+  "breaks": "a3323d4a433a1a4d074e402083df15c63db1a32c",
+  "scenarios": "acp-location-only-update-names-edited-file.e2e.ts add-project-tab-reaches-submit.e2e.ts browser-search-engine-read-only-in-project.e2e.ts citation-finds-file-in-overlapping-projects.e2e.ts citation-skips-ambiguous-project-files.e2e.ts citation-skips-other-project-after-ambiguous-local-search.e2e.ts cited-file-tooltip-keeps-size-after-search.e2e.ts file-picker-keeps-newer-file.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts project-action-draft-survives-failed-import.e2e.ts queued-message-shows-file-mention-by-name.e2e.ts rejected-theme-file-supersedes-earlier-read.e2e.ts relative-citation-opens-punctuated-file.e2e.ts saved-file-shows-external-edit.e2e.ts short-window-file-suggestions-reach-last-file.e2e.ts shrunk-window-file-suggestions-reach-first-file.e2e.ts terminal-file-uri-opens-its-exact-file.e2e.ts terminal-hostname-file-link-opens-its-file.e2e.ts thread-find-matches-file-line-range.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts"
+ },
+ {
+  "n": "c055",
+  "before": "a09738fb435120d08707db0142ca55b3b7b5c7ec",
+  "breaks": "fb4558d77d0437a056bdd1604a48b47b3f5db069",
+  "scenarios": "acp-location-only-update-names-edited-file.e2e.ts browser-search-engine-read-only-in-project.e2e.ts caret-onto-trigger-leaves-keys-with-text.e2e.ts citation-finds-file-in-overlapping-projects.e2e.ts cited-file-tooltip-keeps-size-after-search.e2e.ts copied-literal-markdown-sends-as-shown.e2e.ts file-picker-keeps-newer-file.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts panel-conditioned-enter-still-sends.e2e.ts queued-message-shows-file-mention-by-name.e2e.ts rejected-theme-file-supersedes-earlier-read.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts saved-file-shows-external-edit.e2e.ts short-window-file-suggestions-reach-last-file.e2e.ts shrunk-window-file-suggestions-reach-first-file.e2e.ts terminal-hostname-file-link-opens-its-file.e2e.ts terminal-large-paste-reaches-program.e2e.ts thread-find-large-row.e2e.ts"
+ },
+ {
+  "n": "c056",
+  "before": "98d940f6b202e63619c152072b1a88af1ce94eeb",
+  "breaks": "c39c21f870fa75b51c11ef9bec67fcd1a96dc14a",
+  "scenarios": "linear-settings-name-another-team.e2e.ts restored-settings-directory-stays-live.e2e.ts"
+ },
+ {
+  "n": "c057",
+  "before": "14cc3d1d38e42040a247a506d2a5586087b3adda",
+  "breaks": "83a7c75b88b45c8076a0c42cd442bed3b243f6a0",
+  "scenarios": "add-project-tab-reaches-submit.e2e.ts add-project-takes-the-draft.e2e.ts browser-search-engine-read-only-in-project.e2e.ts citation-skips-ambiguous-project-files.e2e.ts citation-skips-other-project-after-ambiguous-local-search.e2e.ts command-output-keeps-literal-json.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts labs-boring-sidebar-read-only-in-project.e2e.ts panel-conditioned-enter-still-sends.e2e.ts project-action-draft-survives-failed-import.e2e.ts"
+ },
+ {
+  "n": "c059",
+  "before": "605980d3971aa4f28257f9051019a7d033ba6569",
+  "breaks": "8987ba39d496ade970f27f7fcf04ffe6d09121f1",
+  "scenarios": "acp-failed-compaction-drops-cleared-summary.e2e.ts issue-link-picker-finds-accented-thread.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts panel-conditioned-enter-still-sends.e2e.ts pull-request-checkout-error-follows-reference.e2e.ts pull-request-search-keeps-whole-characters.e2e.ts side-panel-preserves-reading-position.e2e.ts workflow-run-title-keeps-whole-characters.e2e.ts"
+ },
+ {
   "n": "c060",
   "before": "41d5875e5de1e1e790fccb945369df23a1d8dd2d",
   "breaks": "a3a4592cf53e070aa4dc6f82f6c66ea977f03318",
   "scenarios": "archive-lists-thread-archived-elsewhere.e2e.ts closed-linked-thread-stays-closed-during-pairing.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts idle-terminal-label-follows-language.e2e.ts linked-thread-retry-reads-again.e2e.ts pending-terminal-input-follows-language-change.e2e.ts queued-edit-keeps-thread-mention.e2e.ts terminal-bare-filename-opens-its-location.e2e.ts terminal-closed-elsewhere-leaves-drawer.e2e.ts terminal-drags-tmux-pane-divider.e2e.ts terminal-file-uri-opens-its-exact-file.e2e.ts terminal-hostname-file-link-opens-its-file.e2e.ts terminal-large-paste-reaches-program.e2e.ts terminal-numlock-off-keypad-navigates.e2e.ts terminal-program-background-repaints-screen.e2e.ts terminal-query-after-viewer-closes.e2e.ts terminal-reports-focus-while-enabled.e2e.ts terminal-shows-startup-failure.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts"
+ },
+ {
+  "n": "c061",
+  "before": "8bf40d6c61402f6e3cab43c1252e4cece4f752fd",
+  "breaks": "001fa3e1ba65b8e405f5c3d9e97de8a76939d4bf",
+  "scenarios": "add-project-takes-the-draft.e2e.ts auto-machine-uses-destination-workspace.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts machine-switch-reads-workspace-default.e2e.ts moved-draft-loads-project-workspace.e2e.ts panel-conditioned-enter-still-sends.e2e.ts project-action-draft-survives-failed-import.e2e.ts pull-request-checkout-error-follows-reference.e2e.ts pull-request-search-keeps-whole-characters.e2e.ts side-panel-preserves-reading-position.e2e.ts workspace-default-keeps-unsubmitted-text.e2e.ts"
+ },
+ {
+  "n": "c062",
+  "before": "c959fac84c387613068e5b97c25501e1e0badbd9",
+  "breaks": "236202ad5f627ea82ef672dc6df235f0ae6f6335",
+  "scenarios": "add-project-takes-the-draft.e2e.ts auto-machine-uses-destination-workspace.e2e.ts closing-untouched-browser-panel-floats-nothing.e2e.ts composer-paste-to-code-block.e2e.ts composer-rich-paste-keeps-link.e2e.ts composer-thread-link-after-cr-paragraph.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts machine-switch-reads-workspace-default.e2e.ts moved-draft-loads-project-workspace.e2e.ts panel-conditioned-enter-still-sends.e2e.ts project-action-draft-survives-failed-import.e2e.ts pull-request-checkout-error-follows-reference.e2e.ts pull-request-search-keeps-whole-characters.e2e.ts side-panel-preserves-reading-position.e2e.ts workspace-default-keeps-unsubmitted-text.e2e.ts"
+ },
+ {
+  "n": "c063",
+  "before": "b4d93997eb707075b105ae35280bfc5f71e53224",
+  "breaks": "b35358ee0741547c7a37d0da05da41081fd3ce35",
+  "scenarios": "github-closing-pr-after-first-page.e2e.ts issues-refresh-reads-new-azure-state.e2e.ts machine-switch-keeps-selected-models.e2e.ts"
+ },
+ {
+  "n": "c064",
+  "before": "d6b35930309a142f42219ec53d5a6e1a88f7f62a",
+  "breaks": "bf27eb196aad5962a2b418dba2f76f663279ccf5",
+  "scenarios": "add-project-takes-the-draft.e2e.ts auto-machine-uses-destination-workspace.e2e.ts closed-linked-thread-stays-closed-during-pairing.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts issue-link-picker-finds-accented-thread.e2e.ts issues-retry-keeps-pending-environment.e2e.ts linked-thread-connects-before-fallback-timeout.e2e.ts linked-thread-retry-reads-again.e2e.ts machine-switch-reads-workspace-default.e2e.ts project-action-draft-survives-failed-import.e2e.ts queued-edit-keeps-thread-mention.e2e.ts removed-environment-closes-its-toasts.e2e.ts removing-environment-clears-permission-notice.e2e.ts reopening-browser-keeps-the-newer-thread.e2e.ts thread-find-large-row.e2e.ts thread-find-matches-dotted-capital-i.e2e.ts thread-find-paint-bound.e2e.ts thread-opens-by-link.e2e.ts workspace-default-keeps-unsubmitted-text.e2e.ts"
+ },
+ {
+  "n": "c065",
+  "before": "4d6946278dd6bcbe3b58bad179a9f586bb6eee31",
+  "breaks": "ddcc48f21e0dcca3b9e9a98093580d622f7fc923",
+  "scenarios": "arabic-lines-in-markdown-fence-read-right-to-left.e2e.ts browser-history-keeps-visits-from-both-tabs.e2e.ts closing-untouched-browser-panel-floats-nothing.e2e.ts issues-failed-refresh-keeps-loaded-comments.e2e.ts issues-invalid-host-keeps-page.e2e.ts issues-refresh-discards-pending-older-comments.e2e.ts issues-refresh-reads-new-azure-state.e2e.ts issues-retry-keeps-pending-environment.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts issues-shows-failed-refresh.e2e.ts panel-conditioned-enter-still-sends.e2e.ts pull-request-checkout-error-follows-reference.e2e.ts pull-request-search-keeps-whole-characters.e2e.ts side-panel-preserves-reading-position.e2e.ts"
+ },
+ {
+  "n": "c066",
+  "before": "63a712628fa4801f25047f06cdb59fa29d6bf227",
+  "breaks": "0f9d4039ed771be8329e7cf75d96ad6aabccf0b2",
+  "scenarios": "workflow-run-title-keeps-whole-characters.e2e.ts"
+ },
+ {
+  "n": "c067",
+  "before": "93955ac9bd0d883c1deb87b61941fccf7ea3f4e7",
+  "breaks": "1356a26ebad100c994cca3f6aea406ea5901658c",
+  "scenarios": "caret-onto-trigger-leaves-keys-with-text.e2e.ts find-reveals-clipped-table-cell.e2e.ts large-csv-keeps-position-at-wrapped-end.e2e.ts notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts odt-preview-list-start.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts server-preview-app-link-stops-loading.e2e.ts terminal-large-paste-reaches-program.e2e.ts terminal-query-after-viewer-closes.e2e.ts thread-find-large-row.e2e.ts workspace-default-keeps-unsubmitted-text.e2e.ts"
+ },
+ {
+  "n": "c068",
+  "before": "9a9cfe29103d5547076f2b938d787982105f42d5",
+  "breaks": "658b56d34584fc238bf2d831a5fc26effd520378",
+  "scenarios": "notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts odt-preview-list-start.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts server-preview-app-link-stops-loading.e2e.ts"
+ },
+ {
+  "n": "c069",
+  "before": "5beea72ebaf799c850cc2c0e64422afd4bfa428d",
+  "breaks": "95c949c9633380858dbe413c728a69b1c0542bbe",
+  "scenarios": "acp-refresh-keeps-deleted-session-removed.e2e.ts acp-refused-model-keeps-native-session.e2e.ts attachment-paste-survives-thread-switch.e2e.ts closing-untouched-browser-panel-floats-nothing.e2e.ts composer-thread-link-after-cr-paragraph.e2e.ts copied-items-within-numbered-list-keep-numbers.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts issue-link-picker-finds-accented-thread.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts linked-thread-connects-before-fallback-timeout.e2e.ts linked-thread-retry-reads-again.e2e.ts panel-conditioned-enter-still-sends.e2e.ts queued-edit-keeps-thread-mention.e2e.ts side-panel-preserves-reading-position.e2e.ts thread-find-large-row.e2e.ts thread-find-matches-dotted-capital-i.e2e.ts thread-find-matches-file-line-range.e2e.ts thread-find-paint-bound.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts"
+ },
+ {
+  "n": "c070",
+  "before": "f771ee89a4f9553647a802c175f68421c19a5000",
+  "breaks": "e70368d582ac5c5d7d966a39eaf7e81d84aeb417",
+  "scenarios": "notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts server-preview-app-link-stops-loading.e2e.ts"
+ },
+ {
+  "n": "c071",
+  "before": "aee6cf558dce75e8b2fb234b976635e5bcb38345",
+  "breaks": "f22ff0003be5868509dc874bd58c21a2666c86ee",
+  "scenarios": "dismissed-machine-clone-keeps-new-dialog.e2e.ts failed-pr-checkout-keeps-unsent-prompt.e2e.ts github-closing-pr-after-first-page.e2e.ts issues-refresh-reads-new-azure-state.e2e.ts machine-switch-keeps-selected-models.e2e.ts notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts pairing-completion-keeps-reopened-dialog.e2e.ts panel-conditioned-enter-still-sends.e2e.ts pr-checkout-keeps-moved-draft-branch.e2e.ts removed-environment-closes-its-toasts.e2e.ts removing-environment-clears-permission-notice.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts scratch-folder-follows-language.e2e.ts server-preview-app-link-stops-loading.e2e.ts terminal-query-after-viewer-closes.e2e.ts unborn-commit-dialog-shows-net-counts.e2e.ts webhook-log-keeps-whole-emoji.e2e.ts"
+ },
+ {
+  "n": "c072",
+  "before": "37fdaf045cae337e3b90bfab76b187c1a018293f",
+  "breaks": "0276302ba72ad7d4602c0c793573b638bb86db44",
+  "scenarios": "composer-bom-fenced-thread-link.e2e.ts composer-paste-to-code-block.e2e.ts composer-rich-paste-keeps-link.e2e.ts composer-thread-link-after-cr-paragraph.e2e.ts panel-conditioned-enter-still-sends.e2e.ts"
+ },
+ {
+  "n": "c073",
+  "before": "a1ab5f44ca0bbeacfbf8d2fe06c8fd80778e33fd",
+  "breaks": "12f36ffc30a07a1149e60be31e3130473a387fd4",
+  "scenarios": "branch-checkout-keeps-draft-workspace.e2e.ts branch-checkout-keeps-moved-draft-project.e2e.ts branch-picker-sees-external-worktree.e2e.ts cancelled-worktree-setup-removes-its-worktree.e2e.ts failed-new-branch-commit-keeps-excluded-files.e2e.ts file-picker-keeps-newer-file.e2e.ts issue-link-picker-finds-accented-thread.e2e.ts orphan-worktree-cleanup-refreshes-size.e2e.ts pr-checkout-keeps-moved-draft-branch.e2e.ts stopped-worktree-turn-sends-in-checkout.e2e.ts"
+ },
+ {
+  "n": "c074",
+  "before": "790011923aa22b355692451796809d67b3e8c5e9",
+  "breaks": "826ca1d231e5e76087bdcdb2cd51aad66546be37",
+  "scenarios": "copied-items-within-numbered-list-keep-numbers.e2e.ts copied-list-tail-keeps-its-numbers.e2e.ts issue-link-picker-finds-accented-thread.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts odt-preview-list-start.e2e.ts pull-request-checkout-error-follows-reference.e2e.ts pull-request-search-keeps-whole-characters.e2e.ts thread-link-paste-after-list-code.e2e.ts"
+ },
+ {
+  "n": "c075",
+  "before": "7df779833d84aa970028ded68d1f7706633e7089",
+  "breaks": "c6bc2269979a990620f88aab247dbbed38baa9b0",
+  "scenarios": "notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts odt-preview-list-start.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts server-preview-app-link-stops-loading.e2e.ts"
+ },
+ {
+  "n": "c076",
+  "before": "00394b3ae368e6e571ab1016441faab800ffa57e",
+  "breaks": "ee961f64c8f8b90ae4efdd464ed22fb8ee9db667",
+  "scenarios": "add-project-takes-the-draft.e2e.ts attachment-paste-survives-thread-switch.e2e.ts composer-bom-fenced-thread-link.e2e.ts composer-paste-to-code-block.e2e.ts composer-rich-paste-keeps-link.e2e.ts composer-thread-link-after-cr-paragraph.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts dismissed-machine-clone-keeps-new-dialog.e2e.ts edit-from-here-dialog-buttons-fit-in-portuguese.e2e.ts enter-during-image-compression-sends-after.e2e.ts late-model-start-failure-keeps-new-image-sendable.e2e.ts moved-draft-loads-project-workspace.e2e.ts odt-preview-list-start.e2e.ts overlapping-image-pastes-keep-order.e2e.ts pairing-completion-keeps-reopened-dialog.e2e.ts panel-conditioned-enter-still-sends.e2e.ts pending-read-image-shows-loading-frame.e2e.ts pr-checkout-keeps-moved-draft-branch.e2e.ts project-action-draft-survives-failed-import.e2e.ts stopped-question-keeps-preparing-image.e2e.ts unborn-commit-dialog-shows-net-counts.e2e.ts"
+ },
+ {
+  "n": "c078",
+  "before": "d7a8b574be2a528d209e3a8668f7e7a383672c53",
+  "breaks": "3952ee33ec518cf822dbe1b111f9272808692a87",
+  "scenarios": "appearance-contrast-strengthens-pressed-toggle.e2e.ts back-keeps-repository-lookup-dismissed.e2e.ts closing-untouched-browser-panel-floats-nothing.e2e.ts copied-items-within-numbered-list-keep-numbers.e2e.ts device-host-test-keeps-pending-status.e2e.ts failed-commit-message-stays-in-its-repository.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts labs-boring-sidebar-read-only-in-project.e2e.ts linear-settings-name-another-team.e2e.ts long-search-keeps-whole-characters.e2e.ts panel-conditioned-enter-still-sends.e2e.ts repository-lookup-keeps-corrected-name.e2e.ts restored-settings-directory-stays-live.e2e.ts side-panel-preserves-reading-position.e2e.ts sidebar-card-pin-button-reachable-by-keyboard.e2e.ts thread-details-agent-tasks-follows-language.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts utf16-merge-conflict-blocks-commit.e2e.ts"
+ },
+ {
+  "n": "c079",
+  "before": "3f63afc1f80ff2ce5b79dbe14f891694eed41078",
+  "breaks": "571203911c8612d9756752b45186ab7d03609001",
+  "scenarios": "auto-machine-uses-destination-workspace.e2e.ts closed-linked-thread-stays-closed-during-pairing.e2e.ts command-output-keeps-literal-json.e2e.ts composer-bom-fenced-thread-link.e2e.ts composer-thread-link-after-cr-paragraph.e2e.ts dismissed-machine-clone-keeps-new-dialog.e2e.ts dismissed-project-create-keeps-reopened-palette.e2e.ts issue-link-picker-finds-accented-thread.e2e.ts issues-retry-keeps-pending-environment.e2e.ts labs-boring-sidebar-read-only-in-project.e2e.ts linked-thread-connects-before-fallback-timeout.e2e.ts linked-thread-retry-reads-again.e2e.ts machine-switch-keeps-selected-models.e2e.ts machine-switch-reads-workspace-default.e2e.ts mention-finds-older-linked-thread.e2e.ts overlapping-project-action-imports-both-persist.e2e.ts pasted-thread-link-with-nested-brackets.e2e.ts project-action-draft-survives-failed-import.e2e.ts pull-request-checkout-error-follows-reference.e2e.ts removed-environment-closes-its-toasts.e2e.ts removing-environment-clears-permission-notice.e2e.ts sidebar-card-pin-button-reachable-by-keyboard.e2e.ts terminal-drags-tmux-pane-divider.e2e.ts thread-link-paste-after-list-code.e2e.ts thread-opens-by-link.e2e.ts thread-search-finds-accented-message.e2e.ts"
+ },
+ {
+  "n": "c080",
+  "before": "752b9f39cfff7d701c262812f1ef26c8a3e642eb",
+  "breaks": "04a84ecd0e6e0748ccc10d3baaa0a1b29e5b03d0",
+  "scenarios": "long-pr-description-keeps-video-preview.e2e.ts notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts odt-preview-list-start.e2e.ts preview-copy-all.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts server-preview-app-link-stops-loading.e2e.ts"
+ },
+ {
+  "n": "c081",
+  "before": "772e3d4d694ca689c8e7e4f089358177ad4ea167",
+  "breaks": "46a13b949dcd8d63842a7a7c7ae8d830ac662c0b",
+  "scenarios": "late-workflow-delete-keeps-current-file.e2e.ts markdown-first-multiline-definition.e2e.ts workflow-definition-follows-disk-after-undo.e2e.ts workflow-run-title-keeps-whole-characters.e2e.ts workflow-summary-keeps-nested-link-label.e2e.ts"
+ },
+ {
+  "n": "c082",
+  "before": "a45c42d4b3089b11e4a6d7ce5075090f3089140a",
+  "breaks": "1e6e7d745a43e162e96dfc960340a09e3af0f569",
+  "scenarios": "action-shortcut-error-retries-same-id.e2e.ts closed-linked-thread-stays-closed-during-pairing.e2e.ts closed-workflow-tab-reopens.e2e.ts editing-default-shortcut-keeps-the-other.e2e.ts holding-stash-shortcut-keeps-prompt-saved.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts terminal-closed-elsewhere-leaves-drawer.e2e.ts workflow-panel-close-shortcut-respects-context-menu.e2e.ts"
+ },
+ {
+  "n": "c083",
+  "before": "a5a39fa84085ed6faa46f644f304d379a19da7e4",
+  "breaks": "36983d658ea3e22270a88a1c0d566db84d40d7a7",
+  "scenarios": "arabic-lines-in-markdown-fence-read-right-to-left.e2e.ts browser-history-keeps-visits-from-both-tabs.e2e.ts clone-suggests-ssh-repository-leaf.e2e.ts closed-linked-thread-stays-closed-during-pairing.e2e.ts closing-untouched-browser-panel-floats-nothing.e2e.ts issues-shortcut-toggles-right-panel.e2e.ts late-workflow-delete-keeps-current-file.e2e.ts markdown-reference-after-list-fence.e2e.ts notebook-erases-after-tab.e2e.ts notebook-erases-with-nul-padding.e2e.ts panel-conditioned-enter-still-sends.e2e.ts side-panel-preserves-reading-position.e2e.ts terminal-closed-elsewhere-leaves-drawer.e2e.ts workflow-definition-follows-disk-after-undo.e2e.ts workflow-mixed-line-endings-undo-clears-unsaved-changes.e2e.ts workflow-run-title-keeps-whole-characters.e2e.ts workflow-summary-keeps-nested-link-label.e2e.ts"
+ },
+ {
+  "n": "c084",
+  "before": "acb45eb218c737d11db1b91e186b8ef7cf12d2c7",
+  "breaks": "401585c314a0e9e42a8911268e66c68fb50ca43f",
+  "scenarios": "side-chat-retry-does-not-leave-empty-fork.e2e.ts side-panel-preserves-reading-position.e2e.ts side-panel-scroll-arrows-hide-when-tabs-fit.e2e.ts side-panel-tab-drag-stays-with-its-thread.e2e.ts"
+ },
+ {
+  "n": "c085",
+  "before": "e0064f86030320d3f370da4e4160919eef5f3a2f",
+  "breaks": "b5c30ad04a1c212167489dd4023a86427d9b9e07",
+  "scenarios": "acp-location-only-update-names-edited-file.e2e.ts citation-finds-file-in-overlapping-projects.e2e.ts cited-file-tooltip-keeps-size-after-search.e2e.ts file-link-ignores-escaped-paragraph-break.e2e.ts file-picker-keeps-newer-file.e2e.ts indented-code-keeps-file-link-label-short.e2e.ts late-workflow-delete-keeps-current-file.e2e.ts queued-message-shows-file-mention-by-name.e2e.ts rejected-theme-file-supersedes-earlier-read.e2e.ts relative-citation-opens-punctuated-file.e2e.ts sandbox-file-link-opens-preview.e2e.ts saved-file-shows-external-edit.e2e.ts sent-file-mention-punctuated-name-opens-file.e2e.ts short-window-file-suggestions-reach-last-file.e2e.ts shrunk-window-file-suggestions-reach-first-file.e2e.ts terminal-file-uri-opens-its-exact-file.e2e.ts terminal-hostname-file-link-opens-its-file.e2e.ts thread-find-matches-file-line-range.e2e.ts"
+ },
+ {
+  "n": "c086",
+  "before": "76c866122b92fb01ee8fd5b205898ced2b2ad4b5",
+  "breaks": "cb1ea9a21331e4430b6dd69df8198d771c02a092",
+  "scenarios": "action-shortcut-error-retries-same-id.e2e.ts add-project-tab-reaches-submit.e2e.ts add-project-takes-the-draft.e2e.ts adding-folder-keeps-current-thread.e2e.ts auto-machine-uses-destination-workspace.e2e.ts back-keeps-repository-lookup-dismissed.e2e.ts clone-suggests-ssh-repository-leaf.e2e.ts command-output-keeps-literal-json.e2e.ts composer-bom-fenced-thread-link.e2e.ts composer-indented-closing-fence-stays-one-block.e2e.ts composer-paste-to-code-block.e2e.ts composer-rich-paste-keeps-link.e2e.ts composer-thread-link-after-cr-paragraph.e2e.ts dismissed-machine-clone-keeps-new-dialog.e2e.ts dismissed-palette-clone-keeps-reopened-palette.e2e.ts dismissed-project-create-keeps-reopened-palette.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts first-stroke-blocks-gallery-navigation.e2e.ts held-scheduled-occurrence.e2e.ts labs-boring-sidebar-read-only-in-project.e2e.ts late-queued-edit-keeps-focus.e2e.ts machine-switch-reads-workspace-default.e2e.ts overlapping-project-action-imports-both-persist.e2e.ts project-action-draft-survives-failed-import.e2e.ts queued-edit-keeps-thread-mention.e2e.ts queued-edit-left-with-only-its-reply-stays-open.e2e.ts queued-edit-uses-selected-model.e2e.ts queued-message-shows-file-mention-by-name.e2e.ts removed-image-failure-keeps-send.e2e.ts repository-lookup-keeps-corrected-name.e2e.ts scratch-folder-follows-language.e2e.ts sidebar-drag-escape-announces-cancellation.e2e.ts steered-compact-waits-for-turn.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts thread-search-keeps-joined-emoji.e2e.ts workflow-panel-close-shortcut-respects-context-menu.e2e.ts"
+ },
+ {
+  "n": "c087",
+  "before": "b64cbc65f460a09632397e4811187f9e02a719e3",
+  "breaks": "e97a6990bbc94386a8de6176f05dacb50af633d5",
+  "scenarios": "auto-machine-uses-destination-workspace.e2e.ts branch-picker-sees-external-worktree.e2e.ts cancelled-worktree-setup-removes-its-worktree.e2e.ts dismissed-machine-clone-keeps-new-dialog.e2e.ts machine-switch-reads-workspace-default.e2e.ts orphan-worktree-cleanup-refreshes-size.e2e.ts scheduled-task-base-branch-keeps-search-pending.e2e.ts stopped-worktree-turn-sends-in-checkout.e2e.ts worktree-repositories-filter-takes-keyboard-open.e2e.ts"
+ },
+ {
+  "n": "c088",
+  "before": "e97a6990bbc94386a8de6176f05dacb50af633d5",
+  "breaks": "ed4188ec64f083d29c8ebdfa5d8249014e810310",
+  "scenarios": "long-pr-description-keeps-video-preview.e2e.ts notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts odt-preview-list-start.e2e.ts preview-copy-all.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts server-preview-app-link-stops-loading.e2e.ts"
+ },
+ {
+  "n": "c089",
+  "before": "7f08ea65b3125d63cceffe134e346fa729cd462e",
+  "breaks": "69155fccd4a5b5405fdeacaf771ffe6fe0175594",
+  "scenarios": "auto-machine-keeps-new-base.e2e.ts auto-machine-uses-destination-workspace.e2e.ts branch-picker-sees-external-worktree.e2e.ts cancelled-worktree-setup-removes-its-worktree.e2e.ts composer-control-shortcut-closes-open-popups.e2e.ts delete-worktree-of-bare-project.e2e.ts failed-background-worktree-setup-after-follow-up.e2e.ts first-commit-updates-worktree-draft.e2e.ts fork-pr-checkout-uses-its-own-worktree.e2e.ts nested-pr-worktree-leaves-shared-checkout-alone.e2e.ts orphan-worktree-cleanup-refreshes-size.e2e.ts pr-worktree-refresh-keeps-a-branch-switched-during-fetch.e2e.ts restored-worktree-keeps-push-remote-commits.e2e.ts restored-worktree-retries-failed-setup.e2e.ts restored-worktree-retries-interrupted-submodules.e2e.ts restored-worktree-setup-after-failed-hook.e2e.ts scheduled-task-base-branch-keeps-search-pending.e2e.ts stopped-worktree-turn-sends-in-checkout.e2e.ts terminal-restored-worktree-runs-setup.e2e.ts worktree-repositories-filter-takes-keyboard-open.e2e.ts worktree-selection-excludes-repositories-without-commits.e2e.ts"
+ },
+ {
+  "n": "c090",
+  "before": "7ca670595c71ff636d84563145f5ce90e7e9e374",
+  "breaks": "5ac8f4aaae0b4ec443213ec07332ceb56195d920",
+  "scenarios": "long-pr-description-keeps-video-preview.e2e.ts notebook-shows-saved-output-in-tall-preview.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts odt-preview-list-start.e2e.ts preview-copy-all.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts server-preview-app-link-stops-loading.e2e.ts"
+ },
+ {
+  "n": "c092",
+  "before": "fe6b58839f95d201ad7772cb10117d653b88f7c4",
+  "breaks": "b2d430e7b19da051ffcd9c271c3d343e5f7e45f5",
+  "scenarios": "acp-session-list-keeps-full-pages.e2e.ts quoted-thread-search-excludes-longer-accented-message-word.e2e.ts quoted-thread-search-finds-decomposed-accent-inside-title-word.e2e.ts"
+ },
+ {
+  "n": "c093",
+  "before": "dbc5fe708254f0f517ec8720c831e56e0e5cdca4",
+  "breaks": "c5832caf0305c709826e6fb65eba923555251a0f",
+  "scenarios": "acp-refresh-keeps-deleted-session-removed.e2e.ts add-project-tab-reaches-submit.e2e.ts add-project-takes-the-draft.e2e.ts adding-folder-keeps-current-thread.e2e.ts back-keeps-repository-lookup-dismissed.e2e.ts clone-suggests-ssh-repository-leaf.e2e.ts discarded-thread-draft-stays-discarded.e2e.ts dismissed-palette-clone-keeps-reopened-palette.e2e.ts first-send-keeps-sidebar-scroll.e2e.ts history-reveals-thread-after-unsent-draft.e2e.ts labs-boring-sidebar-read-only-in-project.e2e.ts offline-settle-keeps-newer-pin-order.e2e.ts quoted-thread-search-excludes-longer-accented-message-word.e2e.ts quoted-thread-search-excludes-longer-hindi-title.e2e.ts quoted-thread-search-finds-decomposed-accent-inside-title-word.e2e.ts quoted-thread-search-finds-decomposed-acronym-title.e2e.ts sidebar-drag-escape-announces-cancellation.e2e.ts sidebar-drag-escape-keeps-pull-requests-open.e2e.ts slow-added-project-takes-the-draft.e2e.ts thread-search-finds-accented-message.e2e.ts thread-search-finds-curly-apostrophe.e2e.ts thread-search-keeps-joined-emoji.e2e.ts"
+ },
+ {
+  "n": "c094",
+  "before": "62c98d9d50631f8b29c6eada597fd7425e219884",
+  "breaks": "d5fe4380365093d70802eaaff5f2e07ad148a691",
+  "scenarios": "annotated-image-download-uses-new-format.e2e.ts attachment-paste-survives-thread-switch.e2e.ts checkout-failure-details-on-open.e2e.ts clone-failure-after-dismissing-progress.e2e.ts enter-during-image-compression-sends-after.e2e.ts failed-file-autosave-reports-the-error.e2e.ts large-gbk-draft-attachment-previews.e2e.ts late-model-start-failure-keeps-new-image-sendable.e2e.ts late-model-start-failure-keeps-new-prompt-sendable.e2e.ts odt-preview-keeps-roman-list-markers.e2e.ts overlapping-image-pastes-keep-order.e2e.ts pending-read-image-shows-loading-frame.e2e.ts preview-copy-all.e2e.ts removed-image-failure-keeps-send.e2e.ts renamed-gzip-tar-keeps-archive-entries.e2e.ts rtf-preview-decodes-gb18030.e2e.ts rtf-preview-keeps-named-text-characters.e2e.ts sandbox-file-link-opens-preview.e2e.ts stopped-question-keeps-preparing-image.e2e.ts terminal-query-after-viewer-closes.e2e.ts terminal-shows-startup-failure.e2e.ts title-failure-keeps-whole-characters.e2e.ts workflow-definition-follows-disk-after-undo.e2e.ts"
+ },
+ {
+  "n": "c095",
+  "before": "0becaf00e829310d6a483e6c59ee2d00ab7b7d5f",
+  "breaks": "ed60abf9a41456bdf7caef39b15c35ff4376220d",
+  "scenarios": "acp-location-only-update-names-edited-file.e2e.ts changes-breakdown-follows-file-kind.e2e.ts chat-file-links-distinguish-normalized-names.e2e.ts citation-finds-file-in-overlapping-projects.e2e.ts cited-file-tooltip-keeps-size-after-search.e2e.ts failed-file-autosave-reports-the-error.e2e.ts file-link-ignores-escaped-paragraph-break.e2e.ts file-picker-keeps-newer-file.e2e.ts indented-code-keeps-file-link-label-short.e2e.ts inside-repository-diff-opens-workspace-file.e2e.ts late-file-pick-keeps-focus-in-current-thread.e2e.ts queued-message-shows-file-mention-by-name.e2e.ts rejected-theme-file-supersedes-earlier-read.e2e.ts relative-citation-opens-punctuated-file.e2e.ts renamed-gzip-tar-keeps-archive-entries.e2e.ts sandbox-file-link-opens-preview.e2e.ts saved-file-shows-external-edit.e2e.ts short-window-file-suggestions-reach-last-file.e2e.ts terminal-file-uri-opens-its-exact-file.e2e.ts terminal-hostname-file-link-opens-its-file.e2e.ts thread-find-matches-file-line-range.e2e.ts"
+ },
+ {
+  "n": "c096",
+  "before": "059360828da0658c57f0a0bf6164a7fff6460581",
+  "breaks": "0f995c7f714037b9edb713cf2f3fe6173279e139",
+  "scenarios": "edit-from-here-keeps-thread-mention.e2e.ts markdown-first-multiline-definition.e2e.ts markdown-footnote-finds-quoted-definition.e2e.ts markdown-inline-tag-before-fence.e2e.ts markdown-reference-after-indented-heading.e2e.ts markdown-reference-after-list-fence.e2e.ts markdown-reference-after-two-space-fence.e2e.ts oversized-markdown-block-has-no-footnote-backlink.e2e.ts quoted-thread-search-finds-accents-inside-message-words.e2e.ts rendered-markdown-keeps-reading-position.e2e.ts"
+ },
+ {
+  "n": "c097",
+  "before": "cc5bc753897bfd06e4127ae58480d7eda5ebe378",
+  "breaks": "52b33a5e2a0ac24611b9b0ba27ac02ee170119c3",
+  "scenarios": "diff-comment-escape-from-button-keeps-sheet.e2e.ts ods-select-all-copies-offscreen-cells.e2e.ts odt-preview-expands-repeated-table-cells.e2e.ts xlsx-other-tabs-work-after-a-sheet-timeout.e2e.ts xlsx-sheet-timeout-keeps-reading-position.e2e.ts"
+ },
+ {
+  "n": "c098",
+  "before": "0ccc538df5376d612b7294485a6ee224c2870855",
+  "breaks": "fe016ced2d7cf2088763d82d1746a2709ce0890d",
+  "scenarios": "annotated-image-download-uses-new-format.e2e.ts enter-during-image-compression-sends-after.e2e.ts late-model-start-failure-keeps-new-image-sendable.e2e.ts overlapping-image-pastes-keep-order.e2e.ts pending-read-image-shows-loading-frame.e2e.ts removed-image-failure-keeps-send.e2e.ts stopped-question-keeps-preparing-image.e2e.ts workflow-definition-follows-disk-after-undo.e2e.ts"
+ },
+ {
+  "n": "c099",
+  "before": "63071628ce8cbdf8023971931117e27447411a14",
+  "breaks": "30501282d6032a6a8559eff720fd706da1ed10c5",
+  "scenarios": "changes-respects-scrolling-while-restoring.e2e.ts changes-restores-the-end-of-the-diff.e2e.ts closing-editor-retries-latest-autosave.e2e.ts composer-paste-to-code-block.e2e.ts diff-comment-escape-from-button-keeps-sheet.e2e.ts diff-context-menu-preserves-leading-space.e2e.ts document-save-keeps-filename-visible.e2e.ts expanding-visible-diffs-keeps-hidden-tests-folded.e2e.ts held-scheduled-occurrence.e2e.ts home-path-tool-rows-show-as-written.e2e.ts indented-code-keeps-file-link-label-short.e2e.ts issues-comment-error-drops-operation-prefix.e2e.ts pr-video-url-inside-inline-code.e2e.ts proposed-plan-title-once-after-code.e2e.ts proposed-plan-title-once-after-comment.e2e.ts pull-request-line-link-finishes-after-reconnect.e2e.ts removed-image-failure-keeps-send.e2e.ts renamed-gzip-tar-keeps-archive-entries.e2e.ts review-comment-preserves-lines-across-hunks.e2e.ts thread-link-paste-after-list-code.e2e.ts"
+ },
+ {
+  "n": "c100",
+  "before": "bde3b7372e2f0a78a41bcf7041e8e4c277694d5b",
+  "breaks": "96c6ba208955336e6b230b75474db45d8db8ac05",
+  "scenarios": "caret-onto-trigger-leaves-keys-with-text.e2e.ts overlapping-image-pastes-keep-order.e2e.ts"
  }
 ]
